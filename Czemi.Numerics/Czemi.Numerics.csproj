@@ -13,6 +13,7 @@
     <EnableNETAnalyzers>False</EnableNETAnalyzers>
     <Authors>Ssemakula Mukiibi</Authors>
     <Company>Czemi</Company>
+    <RepositoryUrl>https://github.com/Ssemakula/Czemi.Numerics</RepositoryUrl>
   </PropertyGroup>
 
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
